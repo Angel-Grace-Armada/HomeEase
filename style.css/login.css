@@ -70,6 +70,10 @@ body {
     padding: 30px 15px;
 }
 
+.mobile-header{
+    display: none;
+}
+
 
 /* ================= LOGIN AND SIGNUP BOX ================= */
 

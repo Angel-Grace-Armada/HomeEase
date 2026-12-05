@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HomeEase | Product Inquiry</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css/inquiry.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="desktop-header">
+
+        <!-- LOGO -->
+        <div class="logo-container">
+            <img src="https://s1.imgbb.ws/file/storage-sv1/71ULn.png" alt="HomeEase Logo">
+        </div>
+        
+        <nav>
+            <a href="homepage.html" >Home</a>
+            <a href="furniture.html">Furniture</a>
+            <a href="appliances.html">Appliances</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="about.html">About Us</a>
+        </nav>
+
+    </header>
+
+    <div class="back-container">
+    <button id="backButton" class="back-button">
+        &lt;
+    </button>
+</div>
+
+
+    <!-- ================= INQUIRY PAGE ================= -->
+
+    <main class="inquiry-container">
+
+        <!-- PAGE HEADING -->
+        <section class="inquiry-heading">
+
+            <h1>Product Inquiry</h1>
+
+            <p>
+                Fill out the form below and we'll get back to you
+                as soon as possible.
+            </p>
+
+        </section>
+
+
+        <!-- ================= INQUIRY FORM ================= -->
+
+        <section class="inquiry-content">
+
+            <form class="inquiry-form">
+
+                <!-- FULL NAME -->
+                <div class="form-group">
+
+                    <label for="fullName">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                        required>
+
+                </div>
+
+
+                <!-- CONTACT NUMBER -->
+                <div class="form-group">
+
+                    <label for="contactNumber">
+                        Contact Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="contactNumber"
+                        name="contactNumber"
+                        placeholder="Enter your contact number"
+                        required>
+
+                </div>
+
+
+                <!-- EMAIL ADDRESS -->
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required>
+
+                </div>
+
+
+                <!-- PRODUCT NAME -->
+                <div class="form-group">
+
+                    <label for="productName">
+                        Product Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="productName"
+                        name="productName"
+                        placeholder="Enter the product you are inquiring about"
+                        required>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+                <div class="form-group">
+
+                    <label for="message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Your message or questions here..."
+                        required></textarea>
+
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+                <button type="submit" class="submit-btn">
+
+                    SUBMIT INQUIRY
+
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer id="contact">
+
+        <p>&copy; 2026 HomeEase. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- ================= MOBILE BOTTOM NAVIGATION ================= -->
+
+    <nav class="bottom-nav">
+
+        <a href="homepage.html" class="bottom-nav-item">
+            <i class="fas fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="furniture.html" class="bottom-nav-item">
+            <i class="fas fa-couch"></i>
+            <span>Furniture</span>
+        </a>
+
+        <a href="appliances.html" class="bottom-nav-item">
+            <i class="fas fa-blender"></i>
+            <span>Appliances</span>
+        </a>
+
+        <a href="inquiry.html" class="bottom-nav-item active">
+            <i class="fas fa-magnifying-glass-dollar"></i>
+            <span>Inquiry</span>
+        </a>
+
+        <a href="contact.html" class="bottom-nav-item">
+            <i class="fas fa-location-dot"></i>
+            <span>Contact Us</span>
+        </a>
+
+        <a href="aboutUs.html" class="bottom-nav-item">
+            <i class="fas fa-circle-info"></i>
+            <span>About Us</span>
+        </a>
+
+    </nav> 
+    <script src="script.js/inquiry.js"></script>
+</body>
+
+</html>

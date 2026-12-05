@@ -1,0 +1,425 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+    color: #222;
+}
+
+
+/* HEADER */
+.desktop-header {
+    height: 75px;
+    width: 100%;
+    background-color: #b9956c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px 0 0;
+}
+
+.logo-container {
+    height: 75px;
+    width: 120px;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+}
+
+.logo-container img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+
+/* DESKTOP NAVIGATION */
+
+.desktop-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+}
+
+.desktop-nav a {
+    text-decoration: none;
+    color: #241b13;
+    font-weight: bold;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.desktop-nav a:hover,
+.desktop-nav a.active {
+    color: #e7d64b;
+}
+
+
+/* MOBILE BRAND */
+
+.mobile-brand {
+    display: none;
+}
+
+
+/* PAGE HEADING */
+
+.page-heading {
+    text-align: center;
+    padding: 45px 20px 35px;
+    position: relative;
+}
+
+.page-heading h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.page-heading p {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* BACK BUTTON */
+
+.back-button {
+    position: absolute;
+    left: 40px;
+    top: 50px;
+
+    font-size: 35px;
+    color: #222;
+    text-decoration: none;
+}
+
+
+/* CONTACT CONTAINER */
+.contact-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: 0 auto 80px;
+    display: grid;
+    grid-template-columns: 55% 45%;
+    gap: 50px;
+    align-items: start;
+}
+
+
+
+/* CONTACT INFORMATION */
+.contact-information {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    min-width: 0;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    min-width: 0;
+}
+
+.contact-item > i {
+    font-size: 25px;
+    width: 35px;
+    min-width: 35px;
+    text-align: center;
+    margin-top: 3px;
+}
+
+.contact-item > div {
+    min-width: 0;
+}
+
+.contact-item h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    font-size: 15px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+
+}
+
+.contact-item a {
+    color: #222;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: #b9956c;
+}
+
+/* MAP */
+.map-container {
+    grid-column: 2;
+    grid-row: 1;
+
+    width: 100%;
+    max-width: 450px;
+    height: 500px;
+
+    margin-top: -30px;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+footer {
+    background-color: #b18e69;
+    color: white;
+
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+
+/* MOBILE BOTTOM NAVIGATION */
+
+.bottom-nav {
+    display: none;
+}
+
+/* ================= MOBILE RESPONSIVE DESIGN ================= */
+
+@media screen and (max-width: 768px) {
+
+    /* HEADER */
+
+    .desktop-header {
+        width: 100%;
+        height: 65px;
+        min-height: 65px;
+
+        background-color: #b9956c;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        position: relative;
+
+        padding: 0;
+    }
+
+    /* HIDE DESKTOP LOGO */
+
+    .logo-container {
+        display: none;
+    }
+
+    /* HIDE DESKTOP NAVIGATION */
+
+    .desktop-nav {
+        display: none;
+    }
+
+    /* HIDE CART ICON */
+
+    .cart {
+        display: none;
+    }
+
+    /* SHOW MOBILE BRAND */
+
+    .mobile-brand {
+        display: block;
+
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+
+        color: white;
+        font-size: 23px;
+        font-weight: bold;
+
+        text-align: center;
+        white-space: nowrap;
+
+        margin: 0;
+    }
+
+
+    /* ================= PAGE HEADING ================= */
+
+    .page-heading {
+        display: none;
+    }
+
+
+    /* ================= CONTACT CONTAINER ================= */
+
+    .contact-container {
+        width: 90%;
+
+        margin: 20px auto 40px;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 25px;
+    }
+
+
+    /* ================= MAP ================= */
+
+    .map-container {
+        width: 100%;
+        max-width: none;
+
+        height: 350px;
+
+        margin: 0;
+
+        order: 1;
+    }
+
+    .map-container iframe {
+        width: 100%;
+        height: 100%;
+
+        border: 0;
+    }
+
+
+    /* ================= CONTACT INFORMATION ================= */
+
+    .contact-information {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 25px;
+
+        order: 2;
+    }
+
+    .contact-item {
+        display: flex;
+        align-items: flex-start;
+
+        gap: 15px;
+
+        width: 100%;
+    }
+
+    .contact-item > i {
+        font-size: 25px;
+
+        width: 30px;
+        min-width: 30px;
+
+        text-align: center;
+        margin-top: 3px;
+    }
+
+    .contact-item > div {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .contact-item h3 {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .contact-item p {
+        font-size: 14px;
+        line-height: 1.6;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    /* ================= FOOTER ================= */
+
+    footer {
+        padding: 18px 10px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+
+
+    /* ================= BOTTOM NAVIGATION ================= */
+
+    body {
+        padding-bottom: 80px;
+    }
+
+    .bottom-nav {
+        display: flex;
+
+        position: fixed;
+        bottom: 0;
+        left: 0;
+
+        width: 100%;
+        height: 70px;
+
+        background-color: white;
+        border-top: 1px solid #ccc;
+
+        justify-content: space-around;
+        align-items: center;
+
+        z-index: 1000;
+    }
+
+    .bottom-nav-item {
+        flex: 1;
+        min-width: 0;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+
+        gap: 5px;
+
+        text-decoration: none;
+        color: black;
+
+        font-size: 10px;
+        font-weight: bold;
+    }
+
+    .bottom-nav-item i {
+        font-size: 22px;
+    }
+
+    .bottom-nav-item span {
+        font-size: 9px;
+        white-space: nowrap;
+    }
+
+    .bottom-nav-item:hover,
+    .bottom-nav-item.active {
+        color: #b9956c;
+    }
+
+}

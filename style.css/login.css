@@ -1,0 +1,252 @@
+
+/* ================= GENERAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0xBftrfy5VnlHyyiQfOP3jGx9y1WHAvdlTFkY8dcedQ&s=10");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* ================= LOGIN SECTION ================= */
+
+.login-section {
+    flex: 1;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px 15px;
+}
+
+
+/* ================= LOGIN AND SIGNUP BOX ================= */
+
+.login-container {
+    width: 390px;
+    max-width: 100%;
+    min-height: 425px;
+
+    background-color: white;
+    border: none;
+    border-radius: 12px;
+
+    padding: 35px 65px 40px;
+}
+
+
+/* HEADING */
+
+.login-container h2 {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 35px;
+    color: black;
+}
+
+
+/* FORM */
+
+.login-container form {
+    width: 100%;
+}
+
+
+/* LABEL */
+
+.login-container label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+
+/* INPUT */
+
+.login-container input {
+    width: 100%;
+    height: 38px;
+
+    border: 1px solid black;
+    border-radius: 20px;
+
+    padding: 8px 12px;
+    font-size: 11px;
+    margin-bottom: 18px;
+
+    background-color: white;
+}
+
+.login-container input:focus {
+    outline: none;
+    border: 1.5px solid #c66a00;
+}
+
+
+/* ================= FORGOT PASSWORD ================= */
+
+.forgot {
+    text-align: right;
+    margin-top: -10px;
+    margin-bottom: 25px;
+}
+
+.forgot a {
+    color: #0066ff;
+    font-size: 11px;
+    text-decoration: underline;
+}
+
+
+/* ================= MESSAGES ================= */
+
+#message,
+#loginMessage {
+    font-size: 11px;
+    text-align: center;
+    color: red;
+    margin-bottom: 10px;
+}
+
+
+/* ================= BUTTONS ================= */
+
+.login-btn,
+.create-btn {
+    width: 100%;
+    height: 38px;
+
+    background-color: #c66a00;
+    border: none;
+    border-radius: 20px;
+
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover,
+.create-btn:hover {
+    background-color: #a95700;
+    color: white;
+}
+
+
+/* ================= OR TEXT ================= */
+
+.or {
+    text-align: center;
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+.bottom-nav {
+    display: none;
+}
+
+.footer {
+    width: 100%;
+    min-height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 12px;
+    background-color: rgb(234, 179, 103);
+
+    flex-shrink: 0;
+}
+
+.footer p {
+    font-size: 13px;
+    color: #121111;
+    text-align: center;
+    margin: 0;
+    font-weight: 600;
+}
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media screen and (max-width: 480px) {
+
+    .login-section {
+        padding: 25px 15px;
+    }
+
+    .login-container {
+        width: 100%;
+        max-width: 390px;
+        min-height: 425px;
+        padding: 35px 35px 40px;
+    }
+
+    .login-container h2 {
+        font-size: 21px;
+        margin-bottom: 30px;
+    }
+
+    .login-container label {
+        font-size: 11px;
+    }
+
+    .login-container input {
+        height: 38px;
+        font-size: 11px;
+    }
+
+    .forgot a {
+        font-size: 11px;
+    }
+
+    .login-btn,
+    .create-btn {
+        height: 38px;
+        font-size: 11px;
+    }
+
+    .or {
+        font-size: 11px;
+    }
+
+    #message,
+    #loginMessage {
+        font-size: 10px;
+    }
+
+    .footer {
+        min-height: 50px;
+    }
+
+    .footer p {
+        font-size: 11px;
+    }
+}

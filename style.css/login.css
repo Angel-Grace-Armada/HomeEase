@@ -28,6 +28,35 @@ body {
 
 
 /* ================= LOGIN SECTION ================= */
+.desktop-header {
+    height: 75px;
+    width: 100%;
+    background-color: #b9956c;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 35px 0 0;
+    flex-shrink: 0;
+}
+
+.logo-container {
+    height: 75px;
+    width: 120px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: white;
+}
+
+.logo-container img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
 
 .login-section {
     flex: 1;
